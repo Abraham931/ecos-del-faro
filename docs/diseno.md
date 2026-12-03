@@ -1,0 +1,1 @@
+Explicación de la mecánica principal: puzles de luz, plataformas y criaturas de la niebla.
