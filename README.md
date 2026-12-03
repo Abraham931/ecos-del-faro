@@ -1,1 +1,1 @@
-Título, descripción de Ecos del Faro y sección «Niveles».
+- Nivel 3 - El faro: aventura entre la niebla, con obstáculos y criaturas misteriosas.Título, descripción de Ecos del Faro y sección «Niveles».
